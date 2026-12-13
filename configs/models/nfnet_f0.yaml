@@ -1,0 +1,7 @@
+id: nfnet_f0
+kind: cnn
+display_name: NFNet-F0
+timm_candidates: [dm_nfnet_f0.dm_in1k, nfnet_f0]
+gradcam_layer: final_conv
+published_plot_epochs: 35
+reconstruction_note: ImageNet weights for NFNet-F0 are published in timm as dm_nfnet_f0.

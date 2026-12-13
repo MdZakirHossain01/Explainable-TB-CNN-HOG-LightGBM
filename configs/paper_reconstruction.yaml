@@ -1,0 +1,12 @@
+# Replays the authors' split if (and only if) their manifest with augmentation lineage is supplied.
+# Without it, prepare-data records the split as UNRECOVERABLE and stops; use leakage_safe.yaml.
+extends: leakage_safe.yaml
+run:
+  name: paper_reconstruction
+split:
+  mode: paper_reconstruction
+  test: {mode: counts, counts: {Normal: 700, Tuberculosis: 700}}
+  paper_manifest: null        # path to the authors' manifest CSV (manifest.py schema)
+  allow_contaminated: false   # refuse scientific evaluation on contaminated splits
+lightgbm:
+  selection: cv               # paper: stratified five-fold CV on the development pool

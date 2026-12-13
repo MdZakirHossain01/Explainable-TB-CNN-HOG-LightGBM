@@ -1,0 +1,7 @@
+model_id,tn,fp,fn,tp,source
+fusion,694,6,2,698,Fig. 4(c) p.17
+hog,681,19,3,697,Section 3.2 p.14 and Fig. 5(c) p.17
+convnextv2,688,12,6,694,Section 3.3 p.16 and Fig. 6(c) p.18
+nfnet_f0,684,16,17,683,Section 3.4 p.16 and Fig. 7(c) p.18
+edgenext_small,686,14,17,683,Section 3.5 p.16 and Fig. 8(c) p.19
+inceptionv3,672,28,26,674,Section 3.6 p.16 and Fig. 9(c) p.19

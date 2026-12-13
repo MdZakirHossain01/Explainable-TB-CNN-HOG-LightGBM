@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: >-
+  This repository is a research reproduction and validation of a published study.
+  If you use the method, please cite the article (preferred-citation below).
+title: "Explainable-TB-CNN-HOG-LightGBM: reproduction and statistical validation repository"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Hossain
+    given-names: Md Zakir
+    affiliation: "College of Engineering and Technology, Grand Canyon University, Phoenix, AZ, USA"
+repository-code: "https://github.com/MdZakirHossain01/Explainable-TB-CNN-HOG-LightGBM"
+keywords:
+  - tuberculosis
+  - chest radiography
+  - HOG
+  - LightGBM
+  - Grad-CAM
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Combining semantic CNN and HOG texture with LightGBM for explainable tuberculosis detection"
+  journal: "Discover Artificial Intelligence"
+  volume: 6
+  start: 409
+  year: 2026
+  doi: "10.1007/s44163-026-01109-2"
+  authors:
+    - family-names: Islam
+      given-names: Md Mainul
+    - family-names: Zerine
+      given-names: Ismoth
+    - family-names: Hossain
+      given-names: Md Zakir
+    - family-names: Khan
+      given-names: Mohammad Aman Ullah
+    - family-names: Shekhor
+      given-names: Kallol Chakraborty
+    - family-names: Islam
+      given-names: Mazharul
+    - family-names: Wata
+      given-names: Chala

@@ -1,0 +1,7 @@
+model_id,model_label,accuracy,accuracy_ci_low,accuracy_ci_high,precision,sensitivity,sensitivity_ci_low,sensitivity_ci_high,f1,specificity,specificity_ci_low,specificity_ci_high
+fusion,Combined (proposed model with HOG) feature extraction,99.45,98.88,99.71,99.45,99.10,98.14,99.61,99.35,99.84,99.20,99.97
+hog,HOG feature extraction,98.43,97.63,98.96,98.43,98.17,96.85,98.91,98.43,99.70,98.96,99.92
+convnextv2,ConvNeXt-V2 feature extraction,98.71,97.98,99.19,98.84,98.52,97.39,99.22,98.70,99.69,98.96,99.92
+nfnet_f0,NFNet-F0 feature extraction,97.64,96.71,98.32,97.63,97.36,95.97,98.37,97.57,99.40,98.54,99.78
+edgenext_small,EdgeNeXt-Small feature extraction,97.80,96.87,98.44,98.04,97.26,95.80,98.26,97.58,99.40,98.54,99.78
+inceptionv3,InceptionV3 feature extraction,96.11,95.00,97.03,96.48,97.26,95.80,98.26,97.58,99.40,98.54,99.78

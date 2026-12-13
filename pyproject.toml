@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tb-screening"
+version = "0.1.0"
+description = "Research reproduction and statistical validation of the CNN-HOG-LightGBM tuberculosis screening study (Discover Artificial Intelligence 6:409, 2026). Research use only; not a medical device."
+readme = "README.md"
+requires-python = ">=3.10"
+maintainers = [{ name = "Md Zakir Hossain" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "scikit-image>=0.22",
+    "opencv-python-headless>=4.8",
+    "bm3d>=4.0",
+    "lightgbm>=4.3",
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "timm>=1.0",
+    "safetensors>=0.4",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "openpyxl>=3.1",
+    "PyWavelets>=1.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "ruff>=0.6"]
+
+[project.scripts]
+tb-screening = "tb_screening.cli:main"
+
+[project.urls]
+Paper = "https://doi.org/10.1007/s44163-026-01109-2"
+Dataset = "https://www.kaggle.com/datasets/tawsifurrahman/tuberculosis-tb-chest-xray-dataset"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["outputs", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["B905"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["tb_screening"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "slow: builds real timm backbones or runs the end-to-end synthetic smoke pipeline",
+]
+
+[tool.coverage.run]
+source = ["tb_screening"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false

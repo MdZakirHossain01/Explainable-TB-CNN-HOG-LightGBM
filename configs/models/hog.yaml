@@ -1,0 +1,8 @@
+id: hog
+kind: hog
+display_name: HOG
+feature_sources: [hog]
+published_plot_epochs: 60
+reconstruction_note: >-
+  HOG-only has no neural network, so it has no training epochs. Its learning curves are
+  LightGBM boosting rounds; the 60 'epochs' in the paper's Fig. 5 cannot be reproduced as such.

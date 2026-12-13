@@ -1,0 +1,7 @@
+id: edgenext_small
+kind: cnn
+display_name: EdgeNeXt-Small
+timm_candidates: [edgenext_small.usi_in1k, edgenext_small]
+gradcam_layer: stages.3
+published_plot_epochs: 60
+reconstruction_note: Stock timm EdgeNeXt-Small.

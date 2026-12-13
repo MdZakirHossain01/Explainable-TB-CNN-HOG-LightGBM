@@ -1,0 +1,8 @@
+id: fusion
+kind: fusion
+display_name: CNN+HOG fusion (proposed)
+feature_sources: [cnn, hog]
+published_plot_epochs: 40
+reconstruction_note: >-
+  The CNN inside the fusion is not named in the paper; fusion_cnn in the run config selects it
+  (default convnextv2, chosen on development grounds only, never on test scores).

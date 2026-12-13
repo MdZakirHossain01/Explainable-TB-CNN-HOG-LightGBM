@@ -1,0 +1,42 @@
+# Environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+
+# Data and generated artifacts: never commit radiographs, archives or checkpoints
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/manifests/*
+!data/manifests/.gitkeep
+outputs/
+*.zip
+*.part
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# Secrets
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

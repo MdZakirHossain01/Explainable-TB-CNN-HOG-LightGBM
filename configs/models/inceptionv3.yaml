@@ -1,0 +1,7 @@
+id: inceptionv3
+kind: cnn
+display_name: Inception V3
+timm_candidates: [inception_v3.tv_in1k, inception_v3]
+gradcam_layer: Mixed_7c
+published_plot_epochs: 20
+reconstruction_note: timm builds Inception V3 without auxiliary logits; minimum input 75 px.

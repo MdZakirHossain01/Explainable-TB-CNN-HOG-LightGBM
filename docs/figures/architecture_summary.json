@@ -1,0 +1,516 @@
+{
+  "backbones": {
+    "convnextv2": {
+      "embedding_dim": 768,
+      "input_size": 224,
+      "layers": [
+        {
+          "name": "stem",
+          "output_shape": [
+            1,
+            96,
+            56,
+            56
+          ],
+          "params": 4896,
+          "type": "Sequential"
+        },
+        {
+          "name": "stages.0",
+          "output_shape": [
+            1,
+            96,
+            56,
+            56
+          ],
+          "params": 239904,
+          "type": "ConvNeXtStage"
+        },
+        {
+          "name": "stages.1",
+          "output_shape": [
+            1,
+            192,
+            28,
+            28
+          ],
+          "params": 996288,
+          "type": "ConvNeXtStage"
+        },
+        {
+          "name": "stages.2",
+          "output_shape": [
+            1,
+            384,
+            14,
+            14
+          ],
+          "params": 11137152,
+          "type": "ConvNeXtStage"
+        },
+        {
+          "name": "stages.3",
+          "output_shape": [
+            1,
+            768,
+            7,
+            7
+          ],
+          "params": 15486720,
+          "type": "ConvNeXtStage"
+        },
+        {
+          "name": "norm_pre",
+          "output_shape": [
+            1,
+            768,
+            7,
+            7
+          ],
+          "params": 0,
+          "type": "Identity"
+        },
+        {
+          "name": "head",
+          "output_shape": [
+            1,
+            2
+          ],
+          "params": 3074,
+          "type": "NormMlpClassifierHead"
+        }
+      ],
+      "params": 27868034,
+      "timm_name": "convnextv2_tiny"
+    },
+    "edgenext_small": {
+      "embedding_dim": 304,
+      "input_size": 256,
+      "layers": [
+        {
+          "name": "stem",
+          "output_shape": [
+            1,
+            48,
+            64,
+            64
+          ],
+          "params": 2448,
+          "type": "Sequential"
+        },
+        {
+          "name": "stages.0",
+          "output_shape": [
+            1,
+            48,
+            64,
+            64
+          ],
+          "params": 57888,
+          "type": "EdgeNeXtStage"
+        },
+        {
+          "name": "stages.1",
+          "output_shape": [
+            1,
+            96,
+            32,
+            32
+          ],
+          "params": 291368,
+          "type": "EdgeNeXtStage"
+        },
+        {
+          "name": "stages.2",
+          "output_shape": [
+            1,
+            160,
+            16,
+            16
+          ],
+          "params": 2085120,
+          "type": "EdgeNeXtStage"
+        },
+        {
+          "name": "stages.3",
+          "output_shape": [
+            1,
+            304,
+            8,
+            8
+          ],
+          "params": 2844400,
+          "type": "EdgeNeXtStage"
+        },
+        {
+          "name": "norm_pre",
+          "output_shape": [
+            1,
+            304,
+            8,
+            8
+          ],
+          "params": 0,
+          "type": "Identity"
+        },
+        {
+          "name": "head",
+          "output_shape": [
+            1,
+            2
+          ],
+          "params": 1218,
+          "type": "NormMlpClassifierHead"
+        }
+      ],
+      "params": 5282442,
+      "timm_name": "edgenext_small"
+    },
+    "inceptionv3": {
+      "embedding_dim": 2048,
+      "input_size": 299,
+      "layers": [
+        {
+          "name": "Conv2d_1a_3x3",
+          "output_shape": [
+            1,
+            32,
+            149,
+            149
+          ],
+          "params": 928,
+          "type": "ConvNormAct"
+        },
+        {
+          "name": "Conv2d_2a_3x3",
+          "output_shape": [
+            1,
+            32,
+            147,
+            147
+          ],
+          "params": 9280,
+          "type": "ConvNormAct"
+        },
+        {
+          "name": "Conv2d_2b_3x3",
+          "output_shape": [
+            1,
+            64,
+            147,
+            147
+          ],
+          "params": 18560,
+          "type": "ConvNormAct"
+        },
+        {
+          "name": "Pool1",
+          "output_shape": [
+            1,
+            64,
+            73,
+            73
+          ],
+          "params": 0,
+          "type": "MaxPool2d"
+        },
+        {
+          "name": "Conv2d_3b_1x1",
+          "output_shape": [
+            1,
+            80,
+            73,
+            73
+          ],
+          "params": 5280,
+          "type": "ConvNormAct"
+        },
+        {
+          "name": "Conv2d_4a_3x3",
+          "output_shape": [
+            1,
+            192,
+            71,
+            71
+          ],
+          "params": 138624,
+          "type": "ConvNormAct"
+        },
+        {
+          "name": "Pool2",
+          "output_shape": [
+            1,
+            192,
+            35,
+            35
+          ],
+          "params": 0,
+          "type": "MaxPool2d"
+        },
+        {
+          "name": "Mixed_5b",
+          "output_shape": [
+            1,
+            256,
+            35,
+            35
+          ],
+          "params": 255904,
+          "type": "InceptionA"
+        },
+        {
+          "name": "Mixed_5c",
+          "output_shape": [
+            1,
+            288,
+            35,
+            35
+          ],
+          "params": 277472,
+          "type": "InceptionA"
+        },
+        {
+          "name": "Mixed_5d",
+          "output_shape": [
+            1,
+            288,
+            35,
+            35
+          ],
+          "params": 285152,
+          "type": "InceptionA"
+        },
+        {
+          "name": "Mixed_6a",
+          "output_shape": [
+            1,
+            768,
+            17,
+            17
+          ],
+          "params": 1153280,
+          "type": "InceptionB"
+        },
+        {
+          "name": "Mixed_6b",
+          "output_shape": [
+            1,
+            768,
+            17,
+            17
+          ],
+          "params": 1297408,
+          "type": "InceptionC"
+        },
+        {
+          "name": "Mixed_6c",
+          "output_shape": [
+            1,
+            768,
+            17,
+            17
+          ],
+          "params": 1691008,
+          "type": "InceptionC"
+        },
+        {
+          "name": "Mixed_6d",
+          "output_shape": [
+            1,
+            768,
+            17,
+            17
+          ],
+          "params": 1691008,
+          "type": "InceptionC"
+        },
+        {
+          "name": "Mixed_6e",
+          "output_shape": [
+            1,
+            768,
+            17,
+            17
+          ],
+          "params": 2141952,
+          "type": "InceptionC"
+        },
+        {
+          "name": "Mixed_7a",
+          "output_shape": [
+            1,
+            1280,
+            8,
+            8
+          ],
+          "params": 1698304,
+          "type": "InceptionD"
+        },
+        {
+          "name": "Mixed_7b",
+          "output_shape": [
+            1,
+            2048,
+            8,
+            8
+          ],
+          "params": 5044608,
+          "type": "InceptionE"
+        },
+        {
+          "name": "Mixed_7c",
+          "output_shape": [
+            1,
+            2048,
+            8,
+            8
+          ],
+          "params": 6076800,
+          "type": "InceptionE"
+        },
+        {
+          "name": "global_pool",
+          "output_shape": [
+            1,
+            2048
+          ],
+          "params": 0,
+          "type": "SelectAdaptivePool2d"
+        },
+        {
+          "name": "head_drop",
+          "output_shape": [
+            1,
+            2048
+          ],
+          "params": 0,
+          "type": "Dropout"
+        },
+        {
+          "name": "fc",
+          "output_shape": [
+            1,
+            2
+          ],
+          "params": 4098,
+          "type": "Linear"
+        }
+      ],
+      "params": 21789666,
+      "timm_name": "inception_v3"
+    },
+    "nfnet_f0": {
+      "embedding_dim": 3072,
+      "input_size": 192,
+      "layers": [
+        {
+          "name": "stem",
+          "output_shape": [
+            1,
+            128,
+            48,
+            48
+          ],
+          "params": 97680,
+          "type": "Sequential"
+        },
+        {
+          "name": "stages.0",
+          "output_shape": [
+            1,
+            256,
+            48,
+            48
+          ],
+          "params": 444545,
+          "type": "Sequential"
+        },
+        {
+          "name": "stages.1",
+          "output_shape": [
+            1,
+            512,
+            24,
+            24
+          ],
+          "params": 2301442,
+          "type": "Sequential"
+        },
+        {
+          "name": "stages.2",
+          "output_shape": [
+            1,
+            1536,
+            12,
+            12
+          ],
+          "params": 38991366,
+          "type": "Sequential"
+        },
+        {
+          "name": "stages.3",
+          "output_shape": [
+            1,
+            1536,
+            6,
+            6
+          ],
+          "params": 21856515,
+          "type": "Sequential"
+        },
+        {
+          "name": "final_conv",
+          "output_shape": [
+            1,
+            3072,
+            6,
+            6
+          ],
+          "params": 4724736,
+          "type": "ScaledStdConv2dSame"
+        },
+        {
+          "name": "final_act",
+          "output_shape": [
+            1,
+            3072,
+            6,
+            6
+          ],
+          "params": 0,
+          "type": "GammaAct"
+        },
+        {
+          "name": "head",
+          "output_shape": [
+            1,
+            2
+          ],
+          "params": 6146,
+          "type": "ClassifierHead"
+        }
+      ],
+      "params": 68422430,
+      "timm_name": "dm_nfnet_f0"
+    }
+  },
+  "hog_dim": 3780,
+  "paths": [
+    "docs\\figures\\diagram_leafwise_vs_levelwise.png",
+    "docs\\figures\\diagram_leafwise_vs_levelwise.svg",
+    "docs\\figures\\diagram_hog_pipeline.png",
+    "docs\\figures\\diagram_hog_pipeline.svg",
+    "docs\\figures\\diagram_pipeline.png",
+    "docs\\figures\\diagram_pipeline.svg",
+    "docs\\figures\\diagram_backbone_convnextv2.png",
+    "docs\\figures\\diagram_backbone_convnextv2.svg",
+    "docs\\figures\\diagram_backbone_nfnet_f0.png",
+    "docs\\figures\\diagram_backbone_nfnet_f0.svg",
+    "docs\\figures\\diagram_backbone_edgenext_small.png",
+    "docs\\figures\\diagram_backbone_edgenext_small.svg",
+    "docs\\figures\\diagram_backbone_inceptionv3.png",
+    "docs\\figures\\diagram_backbone_inceptionv3.svg",
+    "docs\\figures\\diagram_proposed_architecture.png",
+    "docs\\figures\\diagram_proposed_architecture.svg"
+  ]
+}

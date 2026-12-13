@@ -1,0 +1,7 @@
+id: convnextv2
+kind: cnn
+display_name: ConvNeXt V2
+timm_candidates: [convnextv2_tiny.fcmae_ft_in22k_in1k, convnextv2_tiny.fcmae_ft_in1k]
+gradcam_layer: stages.3
+published_plot_epochs: 60
+reconstruction_note: Model size not stated in the paper; tiny is the documented default.

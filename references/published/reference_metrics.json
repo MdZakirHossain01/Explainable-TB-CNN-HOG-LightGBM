@@ -1,0 +1,21 @@
+{
+  "source": "Islam et al., Discover Artificial Intelligence 6:409 (2026), doi:10.1007/s44163-026-01109-2",
+  "status": "published_reference (transcribed, not reproduced)",
+  "test_set": {"normal": 700, "tb": 700, "total": 1400, "page": 14},
+  "table1": {
+    "total_after_augmentation": 8000,
+    "test": 1400,
+    "dev_originals": {"normal": 2310, "tb": 490},
+    "dev_augmented_added": {"normal": 990, "tb": 2810},
+    "train": {"total": 5280, "normal": 2640, "tb": 2640},
+    "validation": {"total": 1320, "normal": 660, "tb": 660},
+    "page": 5
+  },
+  "calibration": {"ece_before": 0.038, "ece_after": 0.011, "brier_before": 0.031, "brier_after": 0.018, "page": 14},
+  "roc_auc_fusion": {"value": 1.00, "rounded_to": 2, "page": 21, "figure": "Fig. 11"},
+  "threshold_example": {"target_specificity": 0.90, "page": 8},
+  "learning_curve_plot_epochs": {"fusion": 40, "hog": 60, "convnextv2": 60, "nfnet_f0": 35, "edgenext_small": 60, "inceptionv3": 20},
+  "lightgbm_search_space": {"num_boost_round": [300, 1200], "learning_rate": [0.05, 0.10], "max_depth": [8, 12], "num_leaves": [31, 63], "min_data_in_leaf": [40, 80], "feature_fraction": [0.7, 0.9], "bagging_fraction": [0.7, 0.9], "page": 8},
+  "hog": {"working_resolution_wh": [64, 128], "l2hys_clip": 0.2, "block_pixels": 16, "page": 11},
+  "text_claims": {"fusion_lr_positive": "exceeds one hundred (p.20)", "fusion_lr_negative": "approaches zero (p.20)"}
+}

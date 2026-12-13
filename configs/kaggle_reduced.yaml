@@ -1,0 +1,25 @@
+# Reproduction run on the public Kaggle release under the leakage-safe protocol with a reduced
+# compute budget (laptop: 8-core CPU for preprocessing/LightGBM, RTX 3050 6 GB for CNN
+# fine-tuning when CUDA PyTorch is installed). Deviations from leakage_safe.yaml, stated with
+# every result:
+#   224 px base and input size for every backbone, faster BM3D profile (step 8, window 15),
+#   3 CNN epochs (patience 2), 10 LightGBM search trials per variant.
+extends: leakage_safe.yaml
+run:
+  name: kaggle_reduced
+  device: auto
+data:
+  source: kaggle
+  raw_dir: data/raw
+preprocess:
+  image_size: 224
+  denoise: {method: bm3d, sigma: auto, sigma_sample: 64, step: 8, search_window: 15}
+  n_jobs: 11
+cnn:
+  input_size: 224
+  epochs: 3
+  batch_size: 32
+  patience: 2
+lightgbm:
+  search:
+    n_trials: 10
