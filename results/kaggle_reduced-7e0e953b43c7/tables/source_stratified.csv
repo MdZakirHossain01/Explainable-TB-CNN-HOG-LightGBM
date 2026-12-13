@@ -1,0 +1,19 @@
+model,source,n,n_tb,accuracy,sensitivity,specificity,auroc
+CNN+HOG fusion (proposed),Belarus TB portal,60,60,100.0,100.0,,
+CNN+HOG fusion (proposed),RSNA pneumonia challenge,609,0,93.6,,93.6,
+CNN+HOG fusion (proposed),Shenzhen/Montgomery (Jaeger 2014),171,80,97.08,100.0,94.51,1.0
+HOG,Belarus TB portal,60,60,95.0,95.0,,
+HOG,RSNA pneumonia challenge,609,0,91.79,,91.79,
+HOG,Shenzhen/Montgomery (Jaeger 2014),171,80,94.15,98.75,90.11,0.990934065934066
+ConvNeXt V2,Belarus TB portal,60,60,100.0,100.0,,
+ConvNeXt V2,RSNA pneumonia challenge,609,0,92.78,,92.78,
+ConvNeXt V2,Shenzhen/Montgomery (Jaeger 2014),171,80,96.49,100.0,93.41,1.0
+NFNet-F0,Belarus TB portal,60,60,100.0,100.0,,
+NFNet-F0,RSNA pneumonia challenge,609,0,91.63,,91.63,
+NFNet-F0,Shenzhen/Montgomery (Jaeger 2014),171,80,96.49,100.0,93.41,0.9997252747252747
+EdgeNeXt-Small,Belarus TB portal,60,60,100.0,100.0,,
+EdgeNeXt-Small,RSNA pneumonia challenge,609,0,97.04,,97.04,
+EdgeNeXt-Small,Shenzhen/Montgomery (Jaeger 2014),171,80,98.83,100.0,97.8,0.9998626373626374
+Inception V3,Belarus TB portal,60,60,100.0,100.0,,
+Inception V3,RSNA pneumonia challenge,609,0,90.31,,90.31,
+Inception V3,Shenzhen/Montgomery (Jaeger 2014),171,80,96.49,98.75,94.51,0.9965659340659341

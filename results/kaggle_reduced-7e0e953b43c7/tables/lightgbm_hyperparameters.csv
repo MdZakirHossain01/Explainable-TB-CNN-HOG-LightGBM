@@ -1,0 +1,7 @@
+model,n_features,sampling,learning_rate,max_depth,num_leaves,min_data_in_leaf,feature_fraction,lambda_l2,max_rounds,best_iteration,scale_pos_weight,threshold,threshold_target_met
+CNN+HOG fusion (proposed),4548,goss,0.0853,11,40,51,0.868,0.096,1005,154,1.0,0.0606,True
+HOG,3780,goss,0.0514,9,48,43,0.752,3.859,1068,490,1.0,0.1333,True
+ConvNeXt V2,768,goss,0.0853,11,40,51,0.868,0.096,1005,200,1.0,0.0541,True
+NFNet-F0,3072,goss,0.0595,11,61,78,0.749,1.705,842,359,1.0,0.0588,True
+EdgeNeXt-Small,304,goss,0.0658,8,47,55,0.806,2.806,773,275,1.0,0.2,True
+Inception V3,2048,goss,0.0742,11,57,48,0.822,2.651,440,117,1.0,0.1,True

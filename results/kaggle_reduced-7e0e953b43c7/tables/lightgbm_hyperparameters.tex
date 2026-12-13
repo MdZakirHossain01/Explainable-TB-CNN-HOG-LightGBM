@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\caption{LightGBM hyperparameters and frozen thresholds}
+\label{tab:lightgbm_hyperparameters}
+\begin{tabular}{lrrrrrrrrrrrrr}
+\toprule
+model & n\_features & sampling & learning\_rate & max\_depth & num\_leaves & min\_data\_in\_leaf & feature\_fraction & lambda\_l2 & max\_rounds & best\_iteration & scale\_pos\_weight & threshold & threshold\_target\_met \\
+\midrule
+CNN+HOG fusion (proposed) & 4548 & goss & 0.0853 & 11 & 40 & 51 & 0.8680 & 0.0960 & 1005 & 154 & 1.0000 & 0.0606 & yes \\
+HOG & 3780 & goss & 0.0514 & 9 & 48 & 43 & 0.7520 & 3.8590 & 1068 & 490 & 1.0000 & 0.1333 & yes \\
+ConvNeXt V2 & 768 & goss & 0.0853 & 11 & 40 & 51 & 0.8680 & 0.0960 & 1005 & 200 & 1.0000 & 0.0541 & yes \\
+NFNet-F0 & 3072 & goss & 0.0595 & 11 & 61 & 78 & 0.7490 & 1.7050 & 842 & 359 & 1.0000 & 0.0588 & yes \\
+EdgeNeXt-Small & 304 & goss & 0.0658 & 8 & 47 & 55 & 0.8060 & 2.8060 & 773 & 275 & 1.0000 & 0.2000 & yes \\
+Inception V3 & 2048 & goss & 0.0742 & 11 & 57 & 48 & 0.8220 & 2.6510 & 440 & 117 & 1.0000 & 0.1000 & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

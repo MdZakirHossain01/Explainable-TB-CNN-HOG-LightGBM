@@ -151,3 +151,14 @@ def test_model_dir_follows_extends_chain(tmp_path, repo_root):
     child.write_text(yaml.safe_dump({"extends": str(repo_root / "configs" / "smoke.yaml")}))
     cfg = load_config(child)
     assert load_model_config(cfg, "convnextv2")["id"] == "convnextv2"
+
+
+def test_markdown_table_keeps_counts_integer_and_marks_missing():
+    from tb_screening.reporting.report import _md_table
+
+    df = pd.DataFrame(
+        {"partition": ["train", "calib"], "reported": [2640.0, np.nan], "acc": [0.9476, 0.5]}
+    )
+    text = _md_table(df, 4)
+    assert "| train | 2640 | 0.9476 |" in text
+    assert "| calib | — | 0.5000 |" in text

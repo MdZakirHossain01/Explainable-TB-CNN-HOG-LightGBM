@@ -28,6 +28,10 @@ BIBTEX = """@article{islam2026cnn_hog_tb,
 def _md_table(df: pd.DataFrame, digits: int = 2) -> str:
     def fmt(v):
         if isinstance(v, float):
+            if v != v:  # NaN: value not reported
+                return "—"
+            if v.is_integer() and abs(v) >= 1:
+                return str(int(v))  # counts forced to float by a NaN elsewhere in the column
             return f"{v:.{digits}f}"
         return "" if v is None else str(v)
 

@@ -1,0 +1,67 @@
+[
+  {
+    "comparison":"CNN+HOG fusion (proposed) vs HOG",
+    "mcnemar_b":53,
+    "mcnemar_c":34,
+    "mcnemar_p":0.053003113,
+    "mcnemar_p_holm":0.159009339,
+    "delong_auc_diff":0.0151836735,
+    "delong_p":0.0117234138,
+    "delong_p_holm":0.0586170689,
+    "acc_diff_pp":2.2619047619,
+    "acc_diff_95ci_pp":"[0.24, 4.40]",
+    "auroc_diff_95ci":"[0.0051, 0.0278]"
+  },
+  {
+    "comparison":"CNN+HOG fusion (proposed) vs ConvNeXt V2",
+    "mcnemar_b":8,
+    "mcnemar_c":2,
+    "mcnemar_p":0.109375,
+    "mcnemar_p_holm":0.21875,
+    "delong_auc_diff":0.0000306122,
+    "delong_p":0.3419476494,
+    "delong_p_holm":1.0,
+    "acc_diff_pp":0.7142857143,
+    "acc_diff_95ci_pp":"[0.00, 1.43]",
+    "auroc_diff_95ci":"[-0.0000, 0.0002]"
+  },
+  {
+    "comparison":"CNN+HOG fusion (proposed) vs NFNet-F0",
+    "mcnemar_b":44,
+    "mcnemar_c":31,
+    "mcnemar_p":0.1654279417,
+    "mcnemar_p_holm":0.21875,
+    "delong_auc_diff":0.0001530612,
+    "delong_p":0.5104360828,
+    "delong_p_holm":1.0,
+    "acc_diff_pp":1.5476190476,
+    "acc_diff_95ci_pp":"[-0.48, 3.57]",
+    "auroc_diff_95ci":"[-0.0027, 0.0000]"
+  },
+  {
+    "comparison":"CNN+HOG fusion (proposed) vs EdgeNeXt-Small",
+    "mcnemar_b":12,
+    "mcnemar_c":36,
+    "mcnemar_p":0.0007172697,
+    "mcnemar_p_holm":0.0035863484,
+    "delong_auc_diff":0.0000408163,
+    "delong_p":0.7373605068,
+    "delong_p_holm":1.0,
+    "acc_diff_pp":-2.8571428571,
+    "acc_diff_95ci_pp":"[-4.40, -1.31]",
+    "auroc_diff_95ci":"[-0.0020, 0.0029]"
+  },
+  {
+    "comparison":"CNN+HOG fusion (proposed) vs Inception V3",
+    "mcnemar_b":47,
+    "mcnemar_c":26,
+    "mcnemar_p":0.0186177514,
+    "mcnemar_p_holm":0.0744710057,
+    "delong_auc_diff":0.0038367347,
+    "delong_p":0.0910391683,
+    "delong_p_holm":0.3641566731,
+    "acc_diff_pp":2.5,
+    "acc_diff_95ci_pp":"[0.48, 4.29]",
+    "auroc_diff_95ci":"[-0.0006, 0.0157]"
+  }
+]

@@ -18,6 +18,13 @@ Reported in each run's `reports/run_report.md`, with Wilson CIs, paired tests ag
 baselines, calibration and per-source results. Smoke runs on synthetic images are software tests
 and carry no performance information.
 
+Reduced-compute reproduction run `kaggle_reduced-7e0e953b43c7` (840 test originals: 700 Normal,
+140 TB; threshold frozen on the calibration split for specificity ≥ 0.90): fusion accuracy
+94.76%, sensitivity 100.00%, specificity 93.71%, AUROC 0.9999. EdgeNeXt-Small alone was
+significantly more accurate (97.62%, McNemar Holm p = 0.004), and HOG columns carry 0.002% of
+the fusion booster's gain. A pixel-free source rule reaches 89.17% accuracy on the same test set.
+Full tables: `results/kaggle_reduced-7e0e953b43c7/`.
+
 ## Known risks
 
 - **Source confounding**: Normal images come mostly from the RSNA collection and TB images

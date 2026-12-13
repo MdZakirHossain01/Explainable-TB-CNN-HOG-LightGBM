@@ -1,0 +1,30 @@
+\begin{table}[ht]
+\centering
+\small
+\caption{Test metrics by upstream source}
+\label{tab:source_stratified}
+\begin{tabular}{lrrrrrrr}
+\toprule
+model & source & n & n\_tb & accuracy & sensitivity & specificity & auroc \\
+\midrule
+CNN+HOG fusion (proposed) & Belarus TB portal & 60 & 60 & 100.0000 & 100.0000 & -- & -- \\
+CNN+HOG fusion (proposed) & RSNA pneumonia challenge & 609 & 0 & 93.6000 & -- & 93.6000 & -- \\
+CNN+HOG fusion (proposed) & Shenzhen/Montgomery (Jaeger 2014) & 171 & 80 & 97.0800 & 100.0000 & 94.5100 & 1.0000 \\
+HOG & Belarus TB portal & 60 & 60 & 95.0000 & 95.0000 & -- & -- \\
+HOG & RSNA pneumonia challenge & 609 & 0 & 91.7900 & -- & 91.7900 & -- \\
+HOG & Shenzhen/Montgomery (Jaeger 2014) & 171 & 80 & 94.1500 & 98.7500 & 90.1100 & 0.9909 \\
+ConvNeXt V2 & Belarus TB portal & 60 & 60 & 100.0000 & 100.0000 & -- & -- \\
+ConvNeXt V2 & RSNA pneumonia challenge & 609 & 0 & 92.7800 & -- & 92.7800 & -- \\
+ConvNeXt V2 & Shenzhen/Montgomery (Jaeger 2014) & 171 & 80 & 96.4900 & 100.0000 & 93.4100 & 1.0000 \\
+NFNet-F0 & Belarus TB portal & 60 & 60 & 100.0000 & 100.0000 & -- & -- \\
+NFNet-F0 & RSNA pneumonia challenge & 609 & 0 & 91.6300 & -- & 91.6300 & -- \\
+NFNet-F0 & Shenzhen/Montgomery (Jaeger 2014) & 171 & 80 & 96.4900 & 100.0000 & 93.4100 & 0.9997 \\
+EdgeNeXt-Small & Belarus TB portal & 60 & 60 & 100.0000 & 100.0000 & -- & -- \\
+EdgeNeXt-Small & RSNA pneumonia challenge & 609 & 0 & 97.0400 & -- & 97.0400 & -- \\
+EdgeNeXt-Small & Shenzhen/Montgomery (Jaeger 2014) & 171 & 80 & 98.8300 & 100.0000 & 97.8000 & 0.9999 \\
+Inception V3 & Belarus TB portal & 60 & 60 & 100.0000 & 100.0000 & -- & -- \\
+Inception V3 & RSNA pneumonia challenge & 609 & 0 & 90.3100 & -- & 90.3100 & -- \\
+Inception V3 & Shenzhen/Montgomery (Jaeger 2014) & 171 & 80 & 96.4900 & 98.7500 & 94.5100 & 0.9966 \\
+\bottomrule
+\end{tabular}
+\end{table}

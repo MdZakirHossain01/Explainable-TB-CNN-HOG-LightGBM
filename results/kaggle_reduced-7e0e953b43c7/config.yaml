@@ -1,0 +1,123 @@
+run:
+  name: kaggle_reduced
+  seed: 20260329
+  output_root: outputs
+  device: auto
+data:
+  source: kaggle
+  raw_dir: <local>
+  class_dirs:
+    Normal: 0
+    Tuberculosis: 1
+  allowed_extensions:
+  - .png
+  - .jpg
+  - .jpeg
+  duplicates:
+    phash_hamming_threshold: 20
+    min_correlation: 0.98
+    max_group_size: 50
+split:
+  mode: leakage_safe
+  test:
+    mode: fraction
+    fraction: 0.2
+  val_fraction: 0.15
+  calib_fraction: 0.15
+  n_folds: 5
+  augment_train_to_balance: true
+  train_class_target: null
+preprocess:
+  image_size: 224
+  denoise:
+    method: bm3d
+    sigma: auto
+    sigma_sample: 64
+    step: 8
+    search_window: 15
+  clahe:
+    clip_limit: 2.0
+    tile_grid: 8
+  normalize:
+    mode: unit
+  n_jobs: 11
+augment:
+  rotation_deg: 6.0
+  scale:
+  - 0.95
+  - 1.05
+  translate_frac: 0.05
+  shear_deg: 5.0
+  crop_min_frac: 0.92
+  brightness: 0.12
+  contrast: 0.12
+  gamma:
+  - 0.9
+  - 1.1
+hog:
+  resize_hw:
+  - 128
+  - 64
+  orientations: 9
+  pixels_per_cell: 8
+  cells_per_block: 2
+  block_norm: L2-Hys
+  global_l2: false
+cnn:
+  pretrained: true
+  input_size: 224
+  epochs: 3
+  batch_size: 32
+  lr: 0.0001
+  weight_decay: 0.05
+  trainable_fraction: 0.3
+  patience: 2
+  online_augmentation: true
+  num_workers: 0
+lightgbm:
+  data_sample_strategy: goss
+  selection: holdout_val
+  early_stopping_rounds: 50
+  search:
+    n_trials: 10
+    space:
+      num_boost_round:
+      - 300
+      - 1200
+      learning_rate:
+      - 0.05
+      - 0.1
+      max_depth:
+      - 8
+      - 12
+      num_leaves:
+      - 31
+      - 63
+      min_data_in_leaf:
+      - 40
+      - 80
+      feature_fraction:
+      - 0.7
+      - 0.9
+      min_gain_to_split:
+      - 0.0
+      - 0.1
+      lambda_l2:
+      - 0.0
+      - 5.0
+calibration:
+  method: isotonic
+threshold:
+  target_specificity: 0.9
+stats:
+  bootstrap_resamples: 2000
+  ece_bins: 10
+  reference_model: fusion
+fusion_cnn: convnextv2
+models:
+- fusion
+- hog
+- convnextv2
+- nfnet_f0
+- edgenext_small
+- inceptionv3

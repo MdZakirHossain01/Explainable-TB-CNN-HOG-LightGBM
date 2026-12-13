@@ -1,0 +1,44 @@
+[
+  {
+    "model":"CNN+HOG fusion (proposed)",
+    "TN":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1002.png",
+    "TP":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-106.png",
+    "FP":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1010.png",
+    "FN":"-"
+  },
+  {
+    "model":"HOG",
+    "TN":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1002.png",
+    "TP":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-106.png",
+    "FP":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1034.png",
+    "FN":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-116.png"
+  },
+  {
+    "model":"ConvNeXt V2",
+    "TN":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1002.png",
+    "TP":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-106.png",
+    "FP":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1010.png",
+    "FN":"-"
+  },
+  {
+    "model":"NFNet-F0",
+    "TN":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1002.png",
+    "TP":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-106.png",
+    "FP":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1034.png",
+    "FN":"-"
+  },
+  {
+    "model":"EdgeNeXt-Small",
+    "TN":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1002.png",
+    "TP":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-106.png",
+    "FP":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1034.png",
+    "FN":"-"
+  },
+  {
+    "model":"Inception V3",
+    "TN":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1002.png",
+    "TP":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-106.png",
+    "FP":"orig:TB_Chest_Radiography_Database\/Normal\/Normal-1010.png",
+    "FN":"orig:TB_Chest_Radiography_Database\/Tuberculosis\/Tuberculosis-528.png"
+  }
+]

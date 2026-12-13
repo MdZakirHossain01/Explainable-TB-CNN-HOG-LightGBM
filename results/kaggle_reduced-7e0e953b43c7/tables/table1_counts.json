@@ -1,0 +1,38 @@
+[
+  {
+    "partition":"train",
+    "reported_normal":2640.0,
+    "reported_tb":2640.0,
+    "actual_normal":1960,
+    "actual_tb":1960,
+    "actual_original_normal":1960,
+    "actual_original_tb":392
+  },
+  {
+    "partition":"val",
+    "reported_normal":660.0,
+    "reported_tb":660.0,
+    "actual_normal":420,
+    "actual_tb":84,
+    "actual_original_normal":420,
+    "actual_original_tb":84
+  },
+  {
+    "partition":"test",
+    "reported_normal":700.0,
+    "reported_tb":700.0,
+    "actual_normal":700,
+    "actual_tb":140,
+    "actual_original_normal":700,
+    "actual_original_tb":140
+  },
+  {
+    "partition":"calib (not in paper)",
+    "reported_normal":null,
+    "reported_tb":null,
+    "actual_normal":420,
+    "actual_tb":84,
+    "actual_original_normal":420,
+    "actual_original_tb":84
+  }
+]

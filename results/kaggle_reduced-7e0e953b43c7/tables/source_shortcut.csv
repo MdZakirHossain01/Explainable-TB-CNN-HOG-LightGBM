@@ -1,0 +1,2 @@
+rule,accuracy,sensitivity,specificity,tn,fp,fn,tp
+TB iff the source's training images are majority TB,89.17,100.0,87.0,609,91,0,140

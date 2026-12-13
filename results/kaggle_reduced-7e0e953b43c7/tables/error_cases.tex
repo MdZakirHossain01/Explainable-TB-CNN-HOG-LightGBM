@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\caption{Exemplar and error case ids (deterministic selection)}
+\label{tab:error_cases}
+\begin{tabular}{lrrrr}
+\toprule
+model & TN & TP & FP & FN \\
+\midrule
+CNN+HOG fusion (proposed) & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1002.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-106.png & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1010.png & - \\
+HOG & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1002.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-106.png & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1034.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-116.png \\
+ConvNeXt V2 & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1002.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-106.png & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1010.png & - \\
+NFNet-F0 & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1002.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-106.png & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1034.png & - \\
+EdgeNeXt-Small & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1002.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-106.png & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1034.png & - \\
+Inception V3 & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1002.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-106.png & orig:TB\_Chest\_Radiography\_Database/Normal/Normal-1010.png & orig:TB\_Chest\_Radiography\_Database/Tuberculosis/Tuberculosis-528.png \\
+\bottomrule
+\end{tabular}
+\end{table}

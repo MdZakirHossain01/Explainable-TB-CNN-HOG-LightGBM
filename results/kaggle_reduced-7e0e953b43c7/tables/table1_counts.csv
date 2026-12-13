@@ -1,0 +1,5 @@
+partition,reported_normal,reported_tb,actual_normal,actual_tb,actual_original_normal,actual_original_tb
+train,2640.0,2640.0,1960,1960,1960,392
+val,660.0,660.0,420,84,420,84
+test,700.0,700.0,700,140,700,140
+calib (not in paper),,,420,84,420,84

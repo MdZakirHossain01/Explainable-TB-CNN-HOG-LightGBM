@@ -1,0 +1,12 @@
+[
+  {
+    "rule":"TB iff the source's training images are majority TB",
+    "accuracy":89.17,
+    "sensitivity":100.0,
+    "specificity":87.0,
+    "tn":609,
+    "fp":91,
+    "fn":0,
+    "tp":140
+  }
+]

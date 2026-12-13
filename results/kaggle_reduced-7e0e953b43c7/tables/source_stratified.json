@@ -1,0 +1,182 @@
+[
+  {
+    "model":"CNN+HOG fusion (proposed)",
+    "source":"Belarus TB portal",
+    "n":60,
+    "n_tb":60,
+    "accuracy":100.0,
+    "sensitivity":100.0,
+    "specificity":null,
+    "auroc":null
+  },
+  {
+    "model":"CNN+HOG fusion (proposed)",
+    "source":"RSNA pneumonia challenge",
+    "n":609,
+    "n_tb":0,
+    "accuracy":93.6,
+    "sensitivity":null,
+    "specificity":93.6,
+    "auroc":null
+  },
+  {
+    "model":"CNN+HOG fusion (proposed)",
+    "source":"Shenzhen\/Montgomery (Jaeger 2014)",
+    "n":171,
+    "n_tb":80,
+    "accuracy":97.08,
+    "sensitivity":100.0,
+    "specificity":94.51,
+    "auroc":1.0
+  },
+  {
+    "model":"HOG",
+    "source":"Belarus TB portal",
+    "n":60,
+    "n_tb":60,
+    "accuracy":95.0,
+    "sensitivity":95.0,
+    "specificity":null,
+    "auroc":null
+  },
+  {
+    "model":"HOG",
+    "source":"RSNA pneumonia challenge",
+    "n":609,
+    "n_tb":0,
+    "accuracy":91.79,
+    "sensitivity":null,
+    "specificity":91.79,
+    "auroc":null
+  },
+  {
+    "model":"HOG",
+    "source":"Shenzhen\/Montgomery (Jaeger 2014)",
+    "n":171,
+    "n_tb":80,
+    "accuracy":94.15,
+    "sensitivity":98.75,
+    "specificity":90.11,
+    "auroc":0.9909340659
+  },
+  {
+    "model":"ConvNeXt V2",
+    "source":"Belarus TB portal",
+    "n":60,
+    "n_tb":60,
+    "accuracy":100.0,
+    "sensitivity":100.0,
+    "specificity":null,
+    "auroc":null
+  },
+  {
+    "model":"ConvNeXt V2",
+    "source":"RSNA pneumonia challenge",
+    "n":609,
+    "n_tb":0,
+    "accuracy":92.78,
+    "sensitivity":null,
+    "specificity":92.78,
+    "auroc":null
+  },
+  {
+    "model":"ConvNeXt V2",
+    "source":"Shenzhen\/Montgomery (Jaeger 2014)",
+    "n":171,
+    "n_tb":80,
+    "accuracy":96.49,
+    "sensitivity":100.0,
+    "specificity":93.41,
+    "auroc":1.0
+  },
+  {
+    "model":"NFNet-F0",
+    "source":"Belarus TB portal",
+    "n":60,
+    "n_tb":60,
+    "accuracy":100.0,
+    "sensitivity":100.0,
+    "specificity":null,
+    "auroc":null
+  },
+  {
+    "model":"NFNet-F0",
+    "source":"RSNA pneumonia challenge",
+    "n":609,
+    "n_tb":0,
+    "accuracy":91.63,
+    "sensitivity":null,
+    "specificity":91.63,
+    "auroc":null
+  },
+  {
+    "model":"NFNet-F0",
+    "source":"Shenzhen\/Montgomery (Jaeger 2014)",
+    "n":171,
+    "n_tb":80,
+    "accuracy":96.49,
+    "sensitivity":100.0,
+    "specificity":93.41,
+    "auroc":0.9997252747
+  },
+  {
+    "model":"EdgeNeXt-Small",
+    "source":"Belarus TB portal",
+    "n":60,
+    "n_tb":60,
+    "accuracy":100.0,
+    "sensitivity":100.0,
+    "specificity":null,
+    "auroc":null
+  },
+  {
+    "model":"EdgeNeXt-Small",
+    "source":"RSNA pneumonia challenge",
+    "n":609,
+    "n_tb":0,
+    "accuracy":97.04,
+    "sensitivity":null,
+    "specificity":97.04,
+    "auroc":null
+  },
+  {
+    "model":"EdgeNeXt-Small",
+    "source":"Shenzhen\/Montgomery (Jaeger 2014)",
+    "n":171,
+    "n_tb":80,
+    "accuracy":98.83,
+    "sensitivity":100.0,
+    "specificity":97.8,
+    "auroc":0.9998626374
+  },
+  {
+    "model":"Inception V3",
+    "source":"Belarus TB portal",
+    "n":60,
+    "n_tb":60,
+    "accuracy":100.0,
+    "sensitivity":100.0,
+    "specificity":null,
+    "auroc":null
+  },
+  {
+    "model":"Inception V3",
+    "source":"RSNA pneumonia challenge",
+    "n":609,
+    "n_tb":0,
+    "accuracy":90.31,
+    "sensitivity":null,
+    "specificity":90.31,
+    "auroc":null
+  },
+  {
+    "model":"Inception V3",
+    "source":"Shenzhen\/Montgomery (Jaeger 2014)",
+    "n":171,
+    "n_tb":80,
+    "accuracy":96.49,
+    "sensitivity":98.75,
+    "specificity":94.51,
+    "auroc":0.9965659341
+  }
+]

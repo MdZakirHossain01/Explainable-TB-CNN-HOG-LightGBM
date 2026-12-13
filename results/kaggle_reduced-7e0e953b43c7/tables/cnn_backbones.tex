@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\small
+\caption{CNN backbones}
+\label{tab:cnn_backbones}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+backbone & timm\_name & pretrained & input\_px & embedding\_dim & trainable\_params & total\_params & epochs\_run & best\_epoch & train\_seconds & gradcam\_layer \\
+\midrule
+ConvNeXt V2 & convnextv2\_tiny.fcmae\_ft\_in22k\_in1k & yes & 224 & 768 & 18489218 & 27868034 & 3 & 3 & 228.5000 & stages.3 \\
+EdgeNeXt-Small & edgenext\_small.usi\_in1k & yes & 224 & 304 & 3155986 & 5282442 & 3 & 1 & 226.1600 & stages.3 \\
+Inception V3 & inception\_v3.tv\_in1k & yes & 224 & 2048 & 13488898 & 21789666 & 3 & 3 & 231.2300 & Mixed\_7c \\
+NFNet-F0 & dm\_nfnet\_f0.dm\_in1k & yes & 224 & 3072 & 31018757 & 68422430 & 3 & 1 & 361.9400 & final\_conv \\
+\bottomrule
+\end{tabular}
+\end{table}

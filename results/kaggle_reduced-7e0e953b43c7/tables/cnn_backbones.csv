@@ -1,0 +1,5 @@
+backbone,timm_name,pretrained,input_px,embedding_dim,trainable_params,total_params,epochs_run,best_epoch,train_seconds,gradcam_layer
+ConvNeXt V2,convnextv2_tiny.fcmae_ft_in22k_in1k,True,224,768,18489218,27868034,3,3,228.5,stages.3
+EdgeNeXt-Small,edgenext_small.usi_in1k,True,224,304,3155986,5282442,3,1,226.16,stages.3
+Inception V3,inception_v3.tv_in1k,True,224,2048,13488898,21789666,3,3,231.23,Mixed_7c
+NFNet-F0,dm_nfnet_f0.dm_in1k,True,224,3072,31018757,68422430,3,1,361.94,final_conv

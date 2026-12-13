@@ -1,0 +1,7 @@
+model,TN,TP,FP,FN
+CNN+HOG fusion (proposed),orig:TB_Chest_Radiography_Database/Normal/Normal-1002.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-106.png,orig:TB_Chest_Radiography_Database/Normal/Normal-1010.png,-
+HOG,orig:TB_Chest_Radiography_Database/Normal/Normal-1002.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-106.png,orig:TB_Chest_Radiography_Database/Normal/Normal-1034.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-116.png
+ConvNeXt V2,orig:TB_Chest_Radiography_Database/Normal/Normal-1002.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-106.png,orig:TB_Chest_Radiography_Database/Normal/Normal-1010.png,-
+NFNet-F0,orig:TB_Chest_Radiography_Database/Normal/Normal-1002.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-106.png,orig:TB_Chest_Radiography_Database/Normal/Normal-1034.png,-
+EdgeNeXt-Small,orig:TB_Chest_Radiography_Database/Normal/Normal-1002.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-106.png,orig:TB_Chest_Radiography_Database/Normal/Normal-1034.png,-
+Inception V3,orig:TB_Chest_Radiography_Database/Normal/Normal-1002.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-106.png,orig:TB_Chest_Radiography_Database/Normal/Normal-1010.png,orig:TB_Chest_Radiography_Database/Tuberculosis/Tuberculosis-528.png
